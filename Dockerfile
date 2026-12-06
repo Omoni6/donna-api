@@ -53,7 +53,7 @@ EXPOSE 8000
 # Variables d'environnement par défaut
 ENV PYTHONUNBUFFERED=1
 ENV PYTHONDONTWRITEBYTECODE=1
-ENV API_KEY=donna-api-key-production
+ENV API_KEY=***SUPPRIME***
 ENV DONNA_WORKER_URL=http://donna:8001/api/donna/run
 ENV JWT_SECRET_KEY=your-jwt-secret-key-change-in-production
 ENV CORS_ORIGINS=https://omoni.fr,https://www.omoni.fr
