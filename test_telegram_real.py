@@ -11,10 +11,10 @@ from datetime import datetime
 
 # Configuration avec vos tokens réels
 API_BASE_URL = "http://localhost:8000"
-API_KEY = "donna-api-key-production"
+API_KEY = "***SUPPRIME***"
 
 # Vos tokens Telegram réels
-TELEGRAM_BOT_TOKEN = "7933642559:AAGpYPeZj4qprwhANTK65EakAgFB326wIBk"
+TELEGRAM_BOT_TOKEN = "***SUPPRIME***"
 TELEGRAM_CHAT_ID = "-4832915059"
 TELEGRAM_CHAT_ID_TEAM = "-4907447424"
 TELEGRAM_CHAT_ID_SYSTEM = "-4919674767"
