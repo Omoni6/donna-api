@@ -21,9 +21,9 @@ Configurez les variables d'environnement suivantes :
 ```bash
 # URL et clé API de l'API FastAPI
 OMONI_API_URL=http://donna-api:8000
-OMONI_API_KEY=***SUPPRIME***
+OMONI_API_KEY=donna-api-key-production
 DONNA_API_URL=http://donna-api:8000
-DONNA_API_KEY=***SUPPRIME***
+DONNA_API_KEY=donna-api-key-production
 
 # Configuration optionnelle
 DEFAULT_TELEGRAM_CHAT_ID=-1001234567890
