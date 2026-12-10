@@ -11,7 +11,7 @@ from typing import Dict, Any
 
 # Configuration avec les vrais tokens
 API_BASE_URL = "http://localhost:8000"
-API_KEY = "***SUPPRIME***"  # Remplacez par votre vraie clé API
+API_KEY = "donna-api-key-production"  # Remplacez par votre vraie clé API
 
 def test_endpoint(method: str, endpoint: str, data: Dict[str, Any] = None, params: Dict[str, Any] = None) -> Dict[str, Any]:
     """Tester un endpoint"""
